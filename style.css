@@ -1,0 +1,30 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: black;
+}
+.nav-link:hover{
+    border-bottom: 2px solid red;
+    transition: 0.5s ease;
+}
+.main-container {
+  height: 100vh;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVcZ4pP_fMZ9ji8LrccMxDekGqzu6E6e1Jow&s');
+  background-attachment: fixed;
+  background-size: cover;
+}
+#Social-Media{
+    background-color: navy;
+}
+.media-link{
+    padding: 1rem;
+    max-width:15rem;
+    margin-left: 1rem;
+    border-radius: 0.5rem;
+    border: 2px solid yellow;
+}
